@@ -5,6 +5,7 @@
 ***************
 
 **[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim) Features:**
+- Item notifier
 - Quick Post
 - Link protection
 - Youtube, game, decals and profile embedding
