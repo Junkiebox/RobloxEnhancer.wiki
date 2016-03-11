@@ -27,3 +27,5 @@
 - Linkify
 - Forum title stretch remover
 - Forum subject assist
+
+(https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim "Roblox Enhancer")
