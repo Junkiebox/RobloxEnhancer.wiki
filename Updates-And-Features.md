@@ -35,4 +35,4 @@
 - Profile embedding online status still doesn't work.
 - Still updating item notifier, you might find a few problems with item notifier.
 
-**If you find any problems, you can [report a problem.](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim/support) 
+**If you find any problems, you can [report a problem.](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim/support)**
