@@ -29,7 +29,6 @@
 - Forum subject assist
 
 
-'''javascript
+```javascript
 var noob=hi
-
-'''
+```
