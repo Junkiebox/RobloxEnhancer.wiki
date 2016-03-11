@@ -27,3 +27,9 @@
 - Linkify
 - Forum title stretch remover
 - Forum subject assist
+
+
+'''javascript
+var noob=hi
+
+'''
