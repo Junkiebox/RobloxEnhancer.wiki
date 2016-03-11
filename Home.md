@@ -1,1 +1,1 @@
-Welcome to the RobloxEnhancer wiki!
+Roblox Enhancer improves the forums for easy use.
