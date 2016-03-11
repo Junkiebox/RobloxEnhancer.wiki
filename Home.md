@@ -1,1 +1,1 @@
-Roblox Enhancer improves the forums for easy use.
+Roblox Enhancer applies features to Roblox website. 
