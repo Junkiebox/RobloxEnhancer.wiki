@@ -28,4 +28,4 @@
 - Forum title stretch remover
 - Forum subject assist
 
-["Roblox Enhancer"](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim "Roblox Enhancer")
+[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim)
