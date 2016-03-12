@@ -1,3 +1,5 @@
+**Auto closing quotes for quick post coming soon!**
+
 **[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim) Updates**
 - 0.73: Repaired imgur link after breaking it on version 0.72.
 - 0.72: New items notifier.
