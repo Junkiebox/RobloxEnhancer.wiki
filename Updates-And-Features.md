@@ -1,12 +1,12 @@
 **[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim) Updates**
-- 0.74: Auto complete quotes
+- 0.74: Auto closing quotes
 - 0.73: Repaired imgur link after breaking it on version 0.72.
 - 0.72: New items notifier.
 
 ***************
 
 **[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim) Features:**
-- Auto complete quotes
+- Auto closing quotes
 - Item notifier
 - Quick Post
 - Link protection
