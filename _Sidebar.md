@@ -1,5 +1,5 @@
 Top Best Features:
-- Auto complete quotes
+- Auto closing quotes
 - Quick Post
 - Item notifier
 - Youtube, Games, Decals and Profiles embedding
