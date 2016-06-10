@@ -1,3 +1,7 @@
+**[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim) 0.80 Updates**
+- OBC theme works after posting using quick post.
+- You can track threads without page refresh.
+
 **[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim) Updates**
 - 0.78: Repaired status and added new checkboxes for control panel.
 - 0.77: Removed ticket notify. Item notifier now notifies 3 times.
