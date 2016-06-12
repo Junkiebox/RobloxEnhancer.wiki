@@ -1,7 +1,5 @@
 # **New item notifications coming soon!**
 
-***************
-
 **[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim) Updates**
 - 0.80: OBC theme works after posting using quick post.
 - 0.80: You can track threads without page refresh.
