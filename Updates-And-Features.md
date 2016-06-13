@@ -2,7 +2,7 @@
 
 **[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim) Updates**
 - 0.81: Recieve notifications for github wiki updates
-- 0.81: item notifications
+- 0.81: New and improved item notifications
 - 0.80: OBC theme works after posting using quick post.
 - 0.80: You can track threads without page refresh.
 - 0.80: New quick post design.
