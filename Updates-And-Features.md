@@ -1,3 +1,6 @@
+## **New Feature coming soon!**
+![Catalog Notification](http://imgur.com/DpA05LY.jpeg)
+
 **[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim) Recent Updates**
 - 0.81: Receive notifications for Github wiki updates
 - 0.81: New and improved catalog notifications
