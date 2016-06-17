@@ -1,4 +1,4 @@
-## **New Feature coming soon!**
+## **New Feature for version 0.82!**
 ![Catalog Notification](http://imgur.com/DpA05LY.jpeg)
 
 **[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim) Recent Updates**
