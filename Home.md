@@ -7,3 +7,4 @@ Roblox Enhancer applies features to Roblox website.
 - assetgame.roblox.com
 - .rbxcdn.com
 - archive.is
+- GitHub.com
