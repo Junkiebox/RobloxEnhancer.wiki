@@ -1,4 +1,4 @@
-Roblox Enhancer applies features to Roblox website.
+Roblox Enhancer applies features to Roblox forum.
 
 *******
 
