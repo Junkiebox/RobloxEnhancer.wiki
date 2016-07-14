@@ -3,7 +3,7 @@
 
 **[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim) Recent**
 
-**Get excited for the new youtube embedding**
+**Get excited for the new youtube embedding, this can take up to 100 videos and wont crash your browser anymore!**
 
 Shows the thumbnail(before you click)
 ![Youtube](http://i.imgur.com/5EZDRhj.png)
