@@ -5,10 +5,10 @@
 
 **Get excited for the new youtube embedding, this can take up to 100 videos and wont crash your browser anymore!**
 
-Shows the thumbnail(before you click)
+Shows the thumbnail(before you click the thumbnail)
 ![Youtube](http://i.imgur.com/5EZDRhj.png)
 
-After you click
+After you click the thumbnail
 ![Youtube](http://i.imgur.com/Idkj1wt.png)
 
 - 0.88: Removed from quick post a [thread](https://t.co/84uCprJK9U) that kept opening in the background every time the page loaded. This should increase page load time.
