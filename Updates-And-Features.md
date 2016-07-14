@@ -1,11 +1,11 @@
 ## **Catalog Notifications**
 ![Catalog Notification](http://imgur.com/DpA05LY.jpeg)
 
-**[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim) Recent 
+**[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim) Recent**
 
 - 0.88: Removed from quick post a [thread](https://t.co/84uCprJK9U) that kept opening in the background every time the page loaded. This should increase page load time.
 
-Updates**
+**Updates**
 - 0.87: R+//317042194﻿ embedding supported
 - 0.83: Repaired decal siggies to appear in a straight line.
 - 0.81: Receive notifications for Github wiki updates
