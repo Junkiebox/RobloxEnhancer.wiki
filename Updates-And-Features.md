@@ -3,6 +3,14 @@
 
 **[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim) Recent**
 
+**Get excited for the new youtube embedding**
+
+Shows the thumbnail(before you click)
+![Youtube](http://i.imgur.com/5EZDRhj.png)
+
+After you click
+![Youtube](http://i.imgur.com/Idkj1wt.png)
+
 - 0.88: Removed from quick post a [thread](https://t.co/84uCprJK9U) that kept opening in the background every time the page loaded. This should increase page load time.
 
 **Updates**
