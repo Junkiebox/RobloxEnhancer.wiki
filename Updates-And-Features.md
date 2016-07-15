@@ -6,7 +6,7 @@
 **Get excited for the new youtube embedding, this can take up to 100 videos and wont crash your browser anymore!**
 
 Shows the thumbnail(before you click the thumbnail)
-![Youtube](http://i.imgur.com/5EZDRhj.png)
+![Youtube](http://i.imgur.com/5kK89cZ.png)
 
 After you click the thumbnail
 ![Youtube](http://i.imgur.com/Idkj1wt.png)
