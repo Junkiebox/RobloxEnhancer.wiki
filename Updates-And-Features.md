@@ -2,18 +2,18 @@
 ![Catalog Notification](http://imgur.com/DpA05LY.jpeg)
 
 **[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim) Recent**
-
-**New youtube embedding now out, this can take up to 100 videos and wont crash your browser anymore! [Test it out here](http://forum.roblox.com/Forum/ShowPost.aspx?PostID=193851776)**
-
-Shows the thumbnail(before you click the thumbnail)
-![Youtube](http://i.imgur.com/5kK89cZ.png)
-
-After you click the thumbnail
-![Youtube](http://i.imgur.com/Idkj1wt.png)
-
-- 0.88: Removed from quick post a [thread](https://t.co/84uCprJK9U) that kept opening in the background every time the page loaded. This should increase page load time.
+- 0.93: 
+- Games and decal embedding now uses API links which means faster loading.
+- Message notification now checks every 1 minute instead of 30 seconds and Github notifications check every 5 minutes.
+- Profile embedding online status now working. The blue underline on the users avatar image indicates the user is online.
 
 **Updates**
+- iPad bot filter
+- Unfollow all button now available
+- R+//317042194﻿ embedding supported
+- 0.92: New Catalog links supported.
+- 0.92: Few bug fixes
+- 0.88: Removed from quick post a [thread](https://t.co/84uCprJK9U) that kept opening in the background every time the page loaded. This should increase page load time.
 - 0.87: R+//317042194﻿ embedding supported
 - 0.83: Repaired decal siggies to appear in a straight line.
 - 0.81: Receive notifications for Github wiki updates
