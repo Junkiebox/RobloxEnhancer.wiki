@@ -1,6 +1,9 @@
 ## **Catalog Notifications**
 ![Catalog Notification](http://imgur.com/DpA05LY.jpeg)
 
+## **New game embedding(Will take a long time to release)**
+![Gaming embedding](http://imgur.com/a/oq4H1.jpeg)
+
 **[Roblox Enhancer](https://chrome.google.com/webstore/detail/roblox-enhancer/gmnpgjlgjedlhfnphihaimmimdmmgiim) Recent**
 - 0.93: 
 - Games and decal embedding now uses API links which means faster loading.
